@@ -1,0 +1,122 @@
+#street_food {
+    text-align: center;
+    background-color: aliceblue;
+    background-color: #6CB840;
+}
+
+.font_type {
+    font-family: 'poppins', 'Arial Narrow', Arial, sans-serif
+}
+
+#intro {
+    color: #649549;
+}
+
+#intro2 {
+    color: #EAAB1B;
+}
+
+#buttons {
+    background-color: #6CB840;
+}
+
+.eating_together {
+    text-align: left;
+}
+
+#food_chain {
+    float: right;
+}
+
+.textnexttoeating {
+    float: right;
+}
+
+#headeattogether {
+    color: #EAAB1B;
+}
+
+#star {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 10%;
+    color: #649549;
+}
+
+#exploring_menu {
+    text-align: center;
+}
+
+#big_hambrger1 {
+    float: left;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 15%;
+
+}
+
+#big_hambrger2 {
+    float: left;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 15%;
+
+}
+
+.explorers {
+    background-color: #C9ECB5;
+}
+
+#hot_deals {
+    text-align: center;
+}
+
+.hotdealing {
+    background-color: #C9ECB5;
+}
+
+#hotdealer {
+    float: left;
+    max-width: 60%;
+}
+
+.hotdealing {
+    background-color: #C9ECB5;
+}
+
+#special {
+    color: #6CB840;
+}
+
+.contacting {
+    background-color: #FFD77C;
+    text-align: center;
+
+}
+
+#send {
+    background-color: #6CB840;
+}
+
+#id {
+    background-color: aliceblue;
+}
+
+.timeopen {
+    background-color: #C9ECB5;
+    float: left;
+    border-right: dotted;
+}
+
+.address {
+    float: inline-start;
+    background-color: #C9ECB5;
+}
+
+.FOLLOW {
+    float: right;
+    background-color: #C9ECB5;
+}

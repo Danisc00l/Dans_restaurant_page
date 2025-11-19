@@ -1,0 +1,65 @@
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+title {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+
+em {
+    text-align: center;
+}
+
+
+video {
+    display: block;
+    margin: 0 auto;
+}
+
+ol {
+    text-align: center;
+
+}
+
+ul {
+    text-align: center;
+}
+
+body {
+    background-image: url("Images/360_F_123731572_KMfBEkpbRlfQj1ypdPVwv4W0r27B9hVJ.jpg");
+    background-color: #cccc;
+}
+
+h5 {
+    text-align: center;
+}
+
+body {
+    font-size: larger;
+}
+
+/*<div class=anything
+/div>
